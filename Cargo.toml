@@ -3,7 +3,6 @@ name = "sigmaos_openoffice_draw"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS openoffice-draw component"
 description = "OpenOffice Draw vector graphics canvas, shape geometry, and visual layout rendering"
 
 [lib]
