@@ -12,7 +12,10 @@ pub struct DrawLayer {
 
 impl DrawLayer {
     pub fn new(name: impl Into<String>) -> Self {
-        Self { name: name.into(), shapes: Vec::new() }
+        Self {
+            name: name.into(),
+            shapes: Vec::new(),
+        }
     }
 
     pub fn add_shape(&mut self, shape: ShapePrimitive) {
@@ -29,7 +32,10 @@ mod tests {
         // Arrange
         let mut layer = DrawLayer::new("Layer 1");
         // Act
-        layer.add_shape(ShapePrimitive::Rectangle { width: 100.0, height: 50.0 });
+        layer.add_shape(ShapePrimitive::Rectangle {
+            width: 100.0,
+            height: 50.0,
+        });
         // Assert
         assert_eq!(layer.shapes.len(), 1);
     }
