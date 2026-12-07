@@ -17,6 +17,6 @@ next_milestone = "Ecosystem integration"
 
 [consolidation]
 status = "consolidated"
-into = "SigmaOS-craft-vector"
+into = "SigmaOS-craft-core"
 date = "2026-12-07"
-note = "Thin scaffold/placeholder consolidated into SigmaOS-craft-vector (working implementation); repo archived (reversible via unarchive)."
+note = "Thin scaffold/placeholder consolidated into SigmaOS-craft-core (working implementation); repo archived (reversible via unarchive)."
