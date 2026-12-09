@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-openoffice-draw
 - **Description:** No GitHub description is set; component scope remains unclassified.
-- **Implementation:** Rust crate — 1 source file(s), ~42 LOC
+- **Implementation:** Rust crate — 1 source file(s), ~468 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** openoffice-draw: real vector-draw layer (2026-12-09)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw.git
-- **Unpushed commits:** 12
+- **Unpushed commits:** 14
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** openoffice-draw-canvas, shape-primitives
