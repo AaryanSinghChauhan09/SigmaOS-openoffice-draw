@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-openoffice-draw
 - **Description:** No GitHub description is set; component scope remains unclassified.
-- **Implementation:** Rust crate — 1 source file(s), ~468 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~491 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** openoffice-draw: real vector-draw layer (2026-12-09)
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-openoffice-draw (2026-12-11)
 - **Working tree:** clean
 
 ## Connection status
