@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openoffice-draw-maintenance
-description: Maintain SigmaOS-openoffice-draw (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-openoffice-draw (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-openoffice-draw Maintenance & Parity Skill
