@@ -1,6 +1,6 @@
 # SigmaOS-openoffice-draw
 
-No GitHub description is set; component scope remains unclassified.
+Vector draw layer: shapes with geometry queries, transforms, and.
 
 - **Category:** Graphics
 - **Engine:** image_graphics
