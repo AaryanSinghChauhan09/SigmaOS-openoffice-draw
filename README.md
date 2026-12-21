@@ -6,6 +6,12 @@
 - **Tests:** none detected
 - **Provides:** `openoffice-draw-canvas`, `shape-primitives`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-office`
+
+Thin scaffold/placeholder consolidated into SigmaOS-craft-core (working implementation); repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Ecosystem integration
