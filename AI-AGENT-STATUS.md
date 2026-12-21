@@ -7,17 +7,17 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-openoffice-draw
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Consolidated into SigmaOS-office (thin scaffold/placeholder; stub removal 2026-12-07)
 - **Implementation:** Rust crate — 2 source file(s), ~524 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): real description from crate docs (was placeholder) (2026-12-20)
-- **Working tree:** clean
+- **Last commit:** docs: replace placeholder descriptions with real component descriptions (2026-12-20)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-openoffice-draw.git
-- **Unpushed commits:** 1
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** openoffice-draw-canvas, shape-primitives
