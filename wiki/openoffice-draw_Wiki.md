@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-office
 
 ## Component contract
 
-- **Provides:** openoffice-draw-canvas, shape-primitives
+- **Provides:** `openoffice-draw-canvas`, `shape-primitives`
 - **Maturity:** Production
 - **Language:** rust
 
